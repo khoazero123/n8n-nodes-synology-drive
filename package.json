@@ -45,7 +45,7 @@
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.6",
 		"@types/node": "^24.2.1",
-		"@typescript-eslint/parser": "~8.67.0",
+		"@typescript-eslint/parser": "~8.75.0",
 		"eslint": "9.39.5",
 		"eslint-plugin-n8n-nodes-base": "^1.16.3",
 		"gulp": "^5.0.0",
